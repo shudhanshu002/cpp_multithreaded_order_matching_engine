@@ -1,0 +1,20 @@
+27-02-2026 17:12:47 : INFO , Main thread , starting
+27-02-2026 17:12:47 : INFO , Thread pool , Thread(0) MSFT starting
+27-02-2026 17:12:47 : INFO , Thread pool , Thread(1) AAPL starting
+27-02-2026 17:12:47 : INFO , Thread pool , Thread(2) INTC starting
+27-02-2026 17:12:47 : INFO , Thread pool , Thread(3) GOOGL starting
+27-02-2026 17:12:47 : INFO , Thread pool , Thread(4) QCOM starting
+27-02-2026 17:12:47 : INFO , Thread pool , Thread(5) QQQ starting
+27-02-2026 17:12:47 : INFO , Thread pool , Thread(6) BBRY starting
+27-02-2026 17:12:47 : INFO , Thread pool , Thread(7) SIRI starting
+27-02-2026 17:12:47 : INFO , Thread pool , Thread(8) ZNGA starting
+27-02-2026 17:12:47 : INFO , Thread pool , Thread(9) ARCP starting
+27-02-2026 17:12:47 : INFO , Thread pool , Thread(10) XIV starting
+27-02-2026 17:12:47 : INFO , Thread pool , Thread(11) FOXA starting
+27-02-2026 17:12:47 : INFO , Thread pool , Thread(12) TVIX starting
+27-02-2026 17:12:47 : INFO , Thread pool , Thread(13) YHOO starting
+27-02-2026 17:12:47 : INFO , Thread pool , Thread(14) HBAN starting
+27-02-2026 17:12:47 : INFO , Thread pool , Thread(15) BARC starting
+27-02-2026 17:12:47 : INFO , Incoming message dispatcher , Thread starting
+27-02-2026 17:12:47 : INFO , Outgoing message processor , Thread starting
+27-02-2026 17:12:47 : INFO , FIX Engine , Acceptor started
